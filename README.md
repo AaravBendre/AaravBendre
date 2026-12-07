@@ -22,7 +22,7 @@ CS student at **Penn State Harrisburg** (2+2 program, finishing at University Pa
 **Interests:** network security, log analysis, CTFs, web security
 
 ## Currently learning
-TryHackMe · OverTheWire Bandit · picoCTF · PortSwigger Web Security Academy
+TryHackMe · OverTheWire Bandit · Forage Simulations
 
 ## Get in touch
 - LinkedIn: [linkedin.com/in/aarav-bendre](http://www.linkedin.com/in/aarav-bendre)
