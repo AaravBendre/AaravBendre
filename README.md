@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Aarav 👋
 
-<!--
-**AaravBendre/AaravBendre** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at **Penn State Harrisburg** (2+2 program, finishing at University Park), focused on **cybersecurity**. IB Diploma graduate from Mumbai, India.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Learning offensive and defensive security fundamentals through hands-on practice
+- Building small Python security tools and publishing them here
+- Cyber Lions member at Penn State, preparing for the National Cyber League (NCL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+| Project | What it does | Status |
+|---|---|---|
+| Port Scanner | Multithreaded TCP port scanner in Python | Planned |
+| Log Analyzer | Flags suspicious login activity in auth logs | Planned |
+| Hash Cracker | Dictionary-based hash cracking to study salting | Planned |
+
+*I'll link each project here as I finish it.*
+
+## Skills
+**Languages:** Python, JavaScript
+**Frameworks:** React, Flask
+**Interests:** network security, log analysis, CTFs, web security
+
+## Currently learning
+TryHackMe · OverTheWire Bandit · picoCTF · PortSwigger Web Security Academy
+
+## Get in touch
+- LinkedIn: [linkedin.com/in/aarav-bendre](http://www.linkedin.com/in/aarav-bendre)
+- Email: bendreaarav@gmail.com
